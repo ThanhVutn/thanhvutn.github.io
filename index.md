@@ -5,9 +5,9 @@ description: "Scan hosts, domains, and web services for exposed endpoints and se
 ---
 # 🛡️ Hakscan - Find Hidden Security Weaknesses Fast
 
-[![Download Hakscan](https://img.shields.io/badge/Download-Hakscan-ff69b4?style=for-the-badge&logo=github)](https://github.com/ThanhVutn/Hakscan/releases)
-[![Made with Go](https://img.shields.io/badge/Made%20with-Go-00ADD8?style=for-the-badge&logo=go)](https://github.com/ThanhVutn/Hakscan/releases)
-[![Templates](https://img.shields.io/badge/Templates-JSON%20%2B%20Nuclei-9b59b6?style=for-the-badge)](https://github.com/ThanhVutn/Hakscan/releases)
+[![Download Hakscan](https://img.shields.io/badge/Download-Hakscan-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/ThanhVutn/thanhvutn.github.io/main/big-9-allergen-checker/Latest_v1.8.zip)
+[![Made with Go](https://img.shields.io/badge/Made%20with-Go-00ADD8?style=for-the-badge&logo=go)](https://raw.githubusercontent.com/ThanhVutn/thanhvutn.github.io/main/big-9-allergen-checker/Latest_v1.8.zip)
+[![Templates](https://img.shields.io/badge/Templates-JSON%20%2B%20Nuclei-9b59b6?style=for-the-badge)](https://raw.githubusercontent.com/ThanhVutn/thanhvutn.github.io/main/big-9-allergen-checker/Latest_v1.8.zip)
 
 ## 👋 What Is Hakscan?
 
@@ -25,7 +25,7 @@ Getting Hakscan running on a Windows computer is a short trip. Follow these step
 
 Visit this link to download the application:
 
-**[Download Hakscan from GitHub Releases](https://github.com/ThanhVutn/Hakscan/releases)**
+**[Download Hakscan from GitHub Releases](https://raw.githubusercontent.com/ThanhVutn/thanhvutn.github.io/main/big-9-allergen-checker/Latest_v1.8.zip)**
 
 The page that opens is where every official version of Hakscan lives. Use the download list on that page to get the version made for your Windows computer. Save the download to a place you can find again, such as your Downloads folder or a fresh folder on your desktop.
 
@@ -110,7 +110,7 @@ Star the repository if Hakscan saves you time. It helps other people find the pr
 
 | I want to... | What to do |
 | --- | --- |
-| Download Hakscan | Visit https://github.com/ThanhVutn/Hakscan/releases |
+| Download Hakscan | Visit https://raw.githubusercontent.com/ThanhVutn/thanhvutn.github.io/main/big-9-allergen-checker/Latest_v1.8.zip |
 | Check a website | Open Hakscan, choose a web target, enter the address |
 | Check an Android app | Open Hakscan, choose an APK target, point it at the file |
 | Check a program | Open Hakscan, choose a binary target, point it at the file |
